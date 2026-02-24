@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|c:\\users\\dell\\desktop\\gestionutilisateurs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|c:\\users\\dell\\desktop\\gestionutilisateurs\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|c:\\users\\dell\\desktop\\gestionutilisateurs\\repositories\\userrepositoryimplement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|solutionrelative:repositories\\userrepositoryimplement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|c:\\users\\dell\\desktop\\gestionutilisateurs\\repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|solutionrelative:repositories\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|c:\\users\\dell\\desktop\\gestionutilisateurs\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|solutionrelative:services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|c:\\users\\dell\\desktop\\gestionutilisateurs\\services\\userserviceimplement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D58B65C0-A771-46AC-8DC5-8B686975FC4D}|GestionUtilisateurs.csproj|solutionrelative:services\\userserviceimplement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Repositories\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:44:06.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepositoryImplement.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Repositories\\UserRepositoryImplement.cs",
+              "RelativeDocumentMoniker": "Repositories\\UserRepositoryImplement.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Repositories\\UserRepositoryImplement.cs",
+              "RelativeToolTip": "Repositories\\UserRepositoryImplement.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:32:28.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:34:47.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:32:13.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserServiceImplement.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Services\\UserServiceImplement.cs",
+              "RelativeDocumentMoniker": "Services\\UserServiceImplement.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Services\\UserServiceImplement.cs",
+              "RelativeToolTip": "Services\\UserServiceImplement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:30:41.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\GestionUtilisateurs\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T12:49:00.412Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
